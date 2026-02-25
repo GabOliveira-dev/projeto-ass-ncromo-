@@ -31,7 +31,6 @@ body {
 aside {
     background-color: var(--itens-background);
     border-radius: 16px;
-    height: 100%;
     padding: 30px 16px;
     text-align: center;
 }
@@ -68,10 +67,15 @@ aside {
 
 main {
     background-color: var(--itens-background);
-    border-radius: 10px;
+    border-radius: 16px;
     padding: 32px;
     display: flex;
     gap: 24px;
+    width: 850px;
+}
+
+main p{
+    line-height: 1.8;
 }
 
 h2 {
@@ -86,18 +90,12 @@ form {
     gap: 24px;  
 }
 
-form div label {
-    font-size: 18px;
-    font-weight: 400;
-    display: block;
-    margin-bottom: 8px;
+form div p {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.8;
 }
 
-form div input{
-    width: 100%;
-    padding: 12px 16px;
-    background-color: var(--secondary-color);
-    font-family: var(--font-family);
-    line-height: 22.5px;
-    border-radius: 16px;
-}
+
+
+
